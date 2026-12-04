@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Headers (cross-origin isolation for faster Whisper) and the single-page-app redirect live in
+# public/_headers and public/_redirects, so they also apply to drag-and-drop deploys of dist/.
